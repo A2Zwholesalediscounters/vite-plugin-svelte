@@ -11,7 +11,7 @@
     "@sveltejs/kit": "^2.20.7",
     "@sveltejs/vite-plugin-svelte": "workspace:^",
     "svelte": "^5.28.2",
-    "vite": "^6.3.2"
+    "vite": "^6.3.4"
   },
   "type": "module"
 }

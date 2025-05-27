@@ -12,6 +12,6 @@
     "@sveltejs/vite-plugin-svelte": "workspace:^",
     "sass": "^1.87.0",
     "svelte": "^5.28.2",
-    "vite": "^6.3.2"
+    "vite": "^6.3.4"
   }
 }
