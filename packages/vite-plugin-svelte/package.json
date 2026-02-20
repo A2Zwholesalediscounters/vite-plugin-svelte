@@ -55,7 +55,7 @@
   "devDependencies": {
     "@types/debug": "^4.1.12",
     "sass": "^1.87.0",
-    "svelte": "^5.28.2",
+    "svelte": "^5.51.5",
     "vite": "^6.3.2"
   }
 }
