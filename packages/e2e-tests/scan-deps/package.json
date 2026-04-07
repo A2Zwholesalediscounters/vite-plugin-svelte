@@ -11,6 +11,6 @@
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "workspace:^",
     "svelte": "^5.28.2",
-    "vite": "^6.3.2"
+    "vite": "^6.4.2"
   }
 }
